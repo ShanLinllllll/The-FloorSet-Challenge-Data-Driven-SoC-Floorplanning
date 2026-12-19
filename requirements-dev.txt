@@ -1,0 +1,2 @@
+# Formatting and static checks; runtime dependencies remain in requirements-step1-lock.txt.
+ruff==0.14.0

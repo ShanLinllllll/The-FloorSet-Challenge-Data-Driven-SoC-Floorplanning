@@ -1,0 +1,169 @@
+{
+  "source_dataset_revision": "7dc7c1bec07bcae583a274f5ed95e5be399cb8db",
+  "splits": {
+    "development": [
+      {
+        "source": "FloorSet/floorset_lite/worker_47/layouts_672.th",
+        "blocks": 29,
+        "samples": 112,
+        "cache": "development_000.pt",
+        "source_sha256": "cc8b68f5632a3e999d7cec13a949996087a37cda0a103143f39e7edc4f1e8b49",
+        "input_digests_sha256": "581ade644781ecb288567e7c228eba3726745dd9f921d7818165acc777c6eef6"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_15/layouts_448.th",
+        "blocks": 37,
+        "samples": 112,
+        "cache": "development_001.pt",
+        "source_sha256": "eb285393de2f033730ecb640d1254ce1316362bcff4e89df3ed60ab23744cb14",
+        "input_digests_sha256": "0b8f380059b6f6cf69cc5e1ecb3541ab4ddbb84bc9914e478d187f7f04793b0f"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_10/layouts_6384.th",
+        "blocks": 45,
+        "samples": 112,
+        "cache": "development_002.pt",
+        "source_sha256": "0f7a8bfbd21934b2391e5818ec3c2257ee3fa8b4a2b3db359576b7fa5bfa3182",
+        "input_digests_sha256": "95b7b9ef7832d2906ceabdeedfa0f650ecc430a5ebccdfbeddb0b1d173bb9859"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_23/layouts_9744.th",
+        "blocks": 55,
+        "samples": 112,
+        "cache": "development_003.pt",
+        "source_sha256": "b54a592baa52365641dd8a62435fd87715cbe29393843d7c46e08e2a8bea5705",
+        "input_digests_sha256": "b096af17e6a57e37907ca472d4043d71868d6ef336ee7c198759fb7ae3c319a7"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_70/layouts_3920.th",
+        "blocks": 62,
+        "samples": 112,
+        "cache": "development_004.pt",
+        "source_sha256": "7f7abc3f4369194225b56cb167cd473dd0227d1c07dd240700d1a10f9e733364",
+        "input_digests_sha256": "e921623eb69f5ac0f1ca04a0a535fcfda3af2165fe1ae69406e64699e0f0c0d3"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_20/layouts_3808.th",
+        "blocks": 71,
+        "samples": 112,
+        "cache": "development_005.pt",
+        "source_sha256": "e41e4ab78bb17df20095a66be5d70cfb98e945f1ba7d0cde47f69ac691620c08",
+        "input_digests_sha256": "c23c4e2b219b69697a8a287ac8ef69493e90f6329c246edd865a5f7d8f81bfcf"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_11/layouts_7392.th",
+        "blocks": 81,
+        "samples": 112,
+        "cache": "development_006.pt",
+        "source_sha256": "0e2e23e71d8c5d2b8a5fac10a7f9259d95341019f9833dcd802585425a19cf1a",
+        "input_digests_sha256": "602414a4b696dca241d00be1a3f9039c2568fa976ca2f3c2ad05e82cbecc0937"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_51/layouts_7168.th",
+        "blocks": 98,
+        "samples": 112,
+        "cache": "development_007.pt",
+        "source_sha256": "a338551242b3f73ede3a1a5cecfe123afe9627e6e45e58a464088aa26f58efcd",
+        "input_digests_sha256": "c7cf55e2d03711029ee9cf39ad046f77981eedc92aebc1991f419ba30a45d7b2"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_37/layouts_0.th",
+        "blocks": 103,
+        "samples": 112,
+        "cache": "development_008.pt",
+        "source_sha256": "ff34c177536b9bf7170d04319a5a070e45ca11a6b9e830998964e6f1882bc10f",
+        "input_digests_sha256": "d2bb8a9cb53d581262c89048b6a183b53faab71ee0c17a02bc03e385b6826663"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_63/layouts_4592.th",
+        "blocks": 112,
+        "samples": 112,
+        "cache": "development_009.pt",
+        "source_sha256": "f4d07c073bef84a7fe1fba0f4664bd52bf02db76efa636d96889fa4fc7123a31",
+        "input_digests_sha256": "ebbd218ee495799ab0a9f107a7c9f3e0fbefe6e75f9ff2f08569c85624ef635e"
+      }
+    ],
+    "holdout": [
+      {
+        "source": "FloorSet/floorset_lite/worker_21/layouts_560.th",
+        "blocks": 29,
+        "samples": 112,
+        "cache": "holdout_000.pt",
+        "source_sha256": "a60da00d8cafbab924a39410580b6cc6305af366b952dcee40789d40ad13e18d",
+        "input_digests_sha256": "d5e4faf8e012778849f23602f14e9948699333db9c98dd990bf1414cf88bf819"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_59/layouts_1456.th",
+        "blocks": 34,
+        "samples": 112,
+        "cache": "holdout_001.pt",
+        "source_sha256": "d562f3a0ad9ae646b842cc7428b4504202dee434a4361aa35ef4d9ce5e968bcc",
+        "input_digests_sha256": "52e7e0bc6db182df26eb76c63542bace45902c138c3cc8ebaa406f9c81a8d2f2"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_16/layouts_5712.th",
+        "blocks": 49,
+        "samples": 112,
+        "cache": "holdout_002.pt",
+        "source_sha256": "dfd24d6d28f73ae276bfceb87ecee8ed15e977f3f4bec358a00ff9c75b9bf1c7",
+        "input_digests_sha256": "c952c3263f2c4a11b5c5466d8d6aa34a11944ecfce4b9ca8cc1e210ea5c38df0"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_17/layouts_784.th",
+        "blocks": 54,
+        "samples": 112,
+        "cache": "holdout_003.pt",
+        "source_sha256": "6fc140b1b423809e2721ce4a6bc6f86e58d68549d147af1dea15dd988408fa24",
+        "input_digests_sha256": "7ff9d22c261255b1dabd1710f0228f6dbbc5ae253edb4740679d464a4fc3970c"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_30/layouts_3696.th",
+        "blocks": 68,
+        "samples": 112,
+        "cache": "holdout_004.pt",
+        "source_sha256": "40cbd66a6b2350b7c45d3f5b263b23c8b2c15d88f4cdd16c59fd521526485fec",
+        "input_digests_sha256": "21f0a915addacdd76037e1e0a20c3eadeac695411092d6ff8f70b0a9db68685b"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_58/layouts_2128.th",
+        "blocks": 78,
+        "samples": 112,
+        "cache": "holdout_005.pt",
+        "source_sha256": "30effa7d04bc897aaf69497a71d054dc7fb355683e70eb3f5bb6c9ac1bd3d82b",
+        "input_digests_sha256": "df7db833ebbd37913a96e372edea1579a44a2cb0b06b9dd4435329660c2affcb"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_28/layouts_9296.th",
+        "blocks": 86,
+        "samples": 112,
+        "cache": "holdout_006.pt",
+        "source_sha256": "54130235ad687812ba8e12832e0f7a55774e8b6ccad05536a3d679b32c049b66",
+        "input_digests_sha256": "801fc9e9801f7e3bf2a03051d6cce65ff12e9fa0972e1cfe793dcc5e8ff7e49e"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_2/layouts_1344.th",
+        "blocks": 95,
+        "samples": 112,
+        "cache": "holdout_007.pt",
+        "source_sha256": "019b0aadd7680f5a895d5dff52ff86b18434f63af24b2d3aa69986f6276f4d01",
+        "input_digests_sha256": "66c1cfadaf58c72ba5d24749bce02ae843ef8fc1e66197105c256f66c1b2bbee"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_4/layouts_5600.th",
+        "blocks": 103,
+        "samples": 112,
+        "cache": "holdout_008.pt",
+        "source_sha256": "9a96f4b8fda0fa309793a7cd468463da3ac36ad0a580fb313f19ad576f0906fe",
+        "input_digests_sha256": "bde29670763515009ab8d14283771e45ea526f5f600c0a6c4edf0c7f7956d64e"
+      },
+      {
+        "source": "FloorSet/floorset_lite/worker_31/layouts_1456.th",
+        "blocks": 120,
+        "samples": 112,
+        "cache": "holdout_009.pt",
+        "source_sha256": "ad01fcaa2de8e600b586d5819ab2cd1d8f6272765afc1245b2a7b26ff61e2c6c",
+        "input_digests_sha256": "2ea24a0e8c0e57d9ecf1f9c588a2cd5fea1d8fe9db6891e786204b0f727648ba"
+      }
+    ]
+  }
+}

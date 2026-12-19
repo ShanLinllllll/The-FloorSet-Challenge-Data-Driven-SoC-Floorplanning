@@ -1,0 +1,12 @@
+.venv/
+.cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+FloorSet/
+downloads/
+outputs/
+output/
+tmp/
+docs/history/
+
